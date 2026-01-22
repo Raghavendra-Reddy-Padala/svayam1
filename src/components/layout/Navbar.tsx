@@ -34,9 +34,10 @@ const Navbar = () => {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
+      // UPDATED: Changed bg-secondary/98 to bg-[#103e31]
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-secondary/98 backdrop-blur-md shadow-lg py-3"
+          ? "bg-[#103e31] backdrop-blur-md shadow-lg py-3"
           : "bg-transparent py-6"
       }`}
     >
@@ -44,7 +45,7 @@ const Navbar = () => {
         {/* Logo */}
         <Link to="/" className="flex flex-col items-center group">
           <span className={`font-display text-2xl md:text-3xl tracking-[0.3em] transition-colors duration-300 ${
-            scrolled ? "text-gold" : "text-cream"
+            scrolled ? "text-[#FCECC7]" : "text-cream"
           }`}>
             SVAYAM
           </span>
@@ -63,12 +64,12 @@ const Navbar = () => {
               to={link.path}
               className={`relative font-body text-sm tracking-widest uppercase transition-colors duration-300 group ${
                 location.pathname === link.path
-                  ? scrolled ? "text-gold" : "text-gold"
-                  : scrolled ? "text-cream/90 hover:text-gold" : "text-cream/80 hover:text-cream"
+                  ? "text-[#FCECC7]"
+                  : scrolled ? "text-cream/90 hover:text-[#FCECC7]" : "text-cream/80 hover:text-[#FCECC7]"
               }`}
             >
               {link.name}
-              <span className={`absolute -bottom-1 left-0 w-0 h-px bg-gold transition-all duration-300 group-hover:w-full ${
+              <span className={`absolute -bottom-1 left-0 w-0 h-px bg-[#FCECC7] transition-all duration-300 group-hover:w-full ${
                 location.pathname === link.path ? "w-full" : ""
               }`} />
             </Link>
@@ -104,7 +105,8 @@ const Navbar = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-secondary/98 backdrop-blur-md"
+            // UPDATED: Changed bg-secondary/98 to bg-[#103e31]
+            className="lg:hidden bg-[#103e31] backdrop-blur-md"
           >
             <div className="container mx-auto px-6 py-8 flex flex-col gap-6">
               {navLinks.map((link, index) => (

@@ -29,8 +29,8 @@ export default {
           foreground: "hsl(var(--primary-foreground))",
         },
         secondary: {
-          DEFAULT: "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
+          DEFAULT: "#103e31",
+  foreground: "#ffffff", // adjust if needed
         },
         destructive: {
           DEFAULT: "hsl(var(--destructive))",

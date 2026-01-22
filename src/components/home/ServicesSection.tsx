@@ -40,7 +40,7 @@ const ServicesSection = () => {
           viewport={{ once: true }}
           className="text-center max-w-2xl mx-auto mb-16"
         >
-          <span className="text-gold font-body text-sm tracking-[0.3em] uppercase">
+          <span className="text-[#FCECC7] font-body text-sm tracking-[0.3em] uppercase">
             Our Services
           </span>
           <h2 className="font-display text-4xl md:text-5xl text-secondary mt-4 mb-6">
@@ -88,7 +88,7 @@ const ServicesSection = () => {
                     <p className="text-cream/70 font-body text-sm line-clamp-2 mb-4">
                       {service.description}
                     </p>
-                    <span className="inline-flex items-center gap-2 text-gold font-body text-sm tracking-wider uppercase group-hover:gap-3 transition-all">
+                    <span className="inline-flex items-center gap-2 text-[#FCECC7] font-body text-sm tracking-wider uppercase group-hover:gap-3 transition-all">
                       Explore
                       <ArrowRight className="w-4 h-4" />
                     </span>

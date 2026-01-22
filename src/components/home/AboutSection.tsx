@@ -42,7 +42,7 @@ const AboutSection = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <span className="text-gold font-body text-sm tracking-[0.3em] uppercase">
+            <span className="text-[#FCECC7] font-body text-sm tracking-[0.3em] uppercase">
               About Svayam
             </span>
             <h2 className="font-display text-4xl md:text-5xl text-cream mt-4 mb-6">
@@ -77,7 +77,7 @@ const AboutSection = () => {
                   transition={{ delay: index * 0.1 }}
                   className="text-center"
                 >
-                  <stat.icon className="w-6 h-6 text-gold mx-auto mb-2" />
+                  <stat.icon className="w-6 h-6 text-[#FCECC7] mx-auto mb-2" />
                   <p className="font-display text-2xl text-cream">{stat.value}</p>
                   <p className="text-cream/50 font-body text-xs tracking-wider uppercase mt-1">
                     {stat.label}

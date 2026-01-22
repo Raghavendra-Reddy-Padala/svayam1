@@ -14,8 +14,8 @@ const HeroSection = () => {
           alt="Svayam Hotel Lobby"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-secondary/90 via-secondary/60 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-secondary/50 via-transparent to-transparent" />
+        <div className="absolute inset-0  from-secondary/90 via-secondary/60 to-transparent" />
+        <div className="absolute inset-0  from-secondary/50 via-transparent to-transparent" />
       </div>
 
       {/* Content */}
@@ -34,7 +34,7 @@ const HeroSection = () => {
             className="flex items-center gap-1 mb-6"
           >
             {[...Array(3)].map((_, i) => (
-              <Star key={i} className="w-5 h-5 fill-gold text-gold" />
+              <Star key={i} className="w-5 h-5 fill-gold text-[#FCECC7]" />
             ))}
             <span className="ml-3 text-cream/70 font-body text-sm tracking-widest uppercase">
               Three Star Royal Hotel
@@ -46,7 +46,7 @@ const HeroSection = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
-            className="text-gold font-body text-sm tracking-[0.5em] uppercase mb-4"
+            className="text-[#FCECC7] font-body text-sm tracking-[0.5em] uppercase mb-4"
           >
             Welcome to
           </motion.p>
@@ -115,7 +115,7 @@ const HeroSection = () => {
           animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 1.5 }}
         >
-          <ChevronDown className="w-5 h-5 text-gold" />
+          <ChevronDown className="w-5 h-5 text-[#FCECC7]" />
         </motion.div>
       </motion.div>
     </section>

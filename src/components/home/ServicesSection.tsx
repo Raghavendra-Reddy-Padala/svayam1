@@ -31,7 +31,7 @@ const services = [
 
 const ServicesSection = () => {
   return (
-    <section className="section-padding bg-cream">
+    <section className="section-padding bg-[cream]">
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <motion.div

@@ -35,7 +35,7 @@ const Navbar = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       // UPDATED: Changed bg-secondary/98 to bg-[#103e31]
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
           ? "bg-[#103e31] backdrop-blur-md shadow-lg py-3"
           : "bg-transparent py-6"
@@ -57,14 +57,14 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center gap-8">
+        <div className="hidden lg:flex  items-center gap-8">
           {navLinks.map((link) => (
             <Link
               key={link.path}
               to={link.path}
-              className={`relative font-body text-sm tracking-widest uppercase transition-colors duration-300 group ${
+              className={`relative font-body text-sm tracking-widest  uppercase transition-colors duration-300 group ${
                 location.pathname === link.path
-                  ? "text-[#FCECC7]"
+                  ? "text-[#FCECC7] "
                   : scrolled ? "text-cream/90 hover:text-[#FCECC7]" : "text-cream/80 hover:text-[#FCECC7]"
               }`}
             >
@@ -77,7 +77,7 @@ const Navbar = () => {
         </div>
 
         {/* Contact Button - Desktop */}
-        <div className="hidden lg:flex items-center gap-4">
+        <div className="hidden lg:flex items-center cursor-pointer gap-4">
           <a href="tel:+919999999999" className={`flex items-center gap-2 font-body text-sm transition-colors ${
             scrolled ? "text-cream/80" : "text-cream/70"
           }`}>

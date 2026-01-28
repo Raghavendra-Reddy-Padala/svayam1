@@ -12,10 +12,10 @@ const HeroSection = () => {
         <img
           src={heroImage}
           alt="Svayam Hotel Lobby"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover opacity-90"
         />
-        <div className="absolute inset-0  from-secondary/90 via-secondary/60 to-transparent" />
-        <div className="absolute inset-0  from-secondary/50 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-black/50" />
+
       </div>
 
       {/* Content */}

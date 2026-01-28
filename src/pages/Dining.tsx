@@ -46,9 +46,9 @@ const Dining = () => {
       <Navbar />
       <main>
         <PageHero
-          title="Fine Dining"
+          title="Dining At Svayam"
           tagline="Culinary Excellence"
-          subtitle="Savor exquisite cuisines crafted with passion and tradition"
+          subtitle="Food that brings people together."
           backgroundImage={restaurantImage}
         />
 
@@ -65,24 +65,24 @@ const Dining = () => {
                   The Restaurant
                 </span>
                 <h2 className="font-display text-4xl md:text-5xl text-secondary mt-4 mb-6">
-                  Rasoi Svayam
+                 Svayam Dining
                 </h2>
                 <div className="w-20 h-px bg-gradient-to-r from-gold to-transparent mb-6" />
                 
-                <div className="space-y-4 text-muted-foreground font-body leading-relaxed mb-8">
-                  <p>
-                    Rasoi Svayam, our signature restaurant, offers a culinary journey 
-                    that celebrates the rich heritage of Indian cuisine while embracing 
-                    contemporary influences. Our master chefs bring decades of experience 
-                    and passion to every dish.
-                  </p>
-                  <p>
-                    From aromatic biryanis to succulent kebabs, from rich curries to 
-                    delicate desserts — every creation is a testament to our commitment 
-                    to culinary excellence. We source the finest ingredients and use 
-                    traditional cooking techniques to create authentic flavors.
-                  </p>
-                </div>
+             <div className="space-y-4 text-muted-foreground font-body leading-relaxed mb-8">
+  <p>
+    Svayam Dining is designed as a warm and welcoming dining space where comfort,
+    flavor, and quality come together. Our menu reflects familiar Indian tastes,
+    prepared with care and consistency for everyday dining and special moments alike.
+  </p>
+  <p>
+    From comforting biryanis and flavorful kebabs to well-balanced curries and
+    handcrafted desserts, every dish focuses on freshness, balance, and taste.
+    We use quality ingredients and time-tested techniques to deliver food that
+    feels satisfying and memorable.
+  </p>
+</div>
+
 
                 {/* Restaurant Info */}
                 <div className="flex flex-wrap gap-6 mb-8">
@@ -92,7 +92,7 @@ const Dining = () => {
                   </div>
                   <div className="flex items-center gap-2 text-muted-foreground">
                     <Phone className="w-5 h-5 text-gold" />
-                    <span className="font-body text-sm">+91 99999 99999</span>
+                    <span className="font-body text-sm">+919666504111</span>
                   </div>
                 </div>
 

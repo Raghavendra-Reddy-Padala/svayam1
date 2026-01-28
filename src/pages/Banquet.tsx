@@ -10,10 +10,22 @@ import gallery5 from "@/assets/gallery-5.jpg";
 import gallery6 from "@/assets/gallery-6.jpg";
 
 const eventTypes = [
-  { title: "Weddings", description: "Create the wedding of your dreams in our magnificent ballroom" },
-  { title: "Receptions", description: "Celebrate special occasions with grandeur and elegance" },
-  { title: "Corporate Events", description: "Professional settings for conferences and meetings" },
-  { title: "Social Gatherings", description: "Perfect venue for parties and celebrations" },
+  {
+    title: "Engagements",
+    description: "An elegant setting designed for intimate Engagements and meaningful celebrations, handled with care and attention to detail.",
+  },
+  {
+    title: "Receptions & Family Celebrations",
+    description: "A refined space to host receptions, anniversaries, and special family occasions in a warm, welcoming atmosphere.",
+  },
+  {
+    title: "Corporate Meetings & Events",
+    description: "Well-planned spaces ideal for conferences, meetings, and professional gatherings with seamless service support.",
+  },
+  {
+    title: "Private & Social Gatherings",
+    description: "Perfect for birthday parties, get-togethers, and private celebrations that deserve a premium setting.",
+  },
 ];
 
 const services = [
@@ -33,7 +45,7 @@ const Banquet = () => {
         <PageHero
           title="Banquet Hall"
           tagline="Celebrations"
-          subtitle="Where grand celebrations come to life with royal elegance"
+          subtitle="Where moments turn into memories."
           backgroundImage={banquetImage}
         />
 
@@ -50,22 +62,19 @@ const Banquet = () => {
                   The Venue
                 </span>
                 <h2 className="font-display text-4xl md:text-5xl text-secondary mt-4 mb-6">
-                  Grand Celebration Hall
-                </h2>
+Svayam Grand Banquet Hall                </h2>
                 <div className="w-20 h-px bg-gradient-to-r from-gold to-transparent mb-6" />
                 
                 <div className="space-y-4 text-muted-foreground font-body leading-relaxed mb-8">
                   <p>
-                    The Svayam Grand Banquet Hall is a masterpiece of design, featuring 
-                    soaring ceilings adorned with crystal chandeliers, elegant décor, 
-                    and an ambiance that transforms every event into an unforgettable 
-                    experience.
+                  Designed for elegance and flexibility, the Svayam Banquet Hall is ideal for weddings, receptions, corporate events, and premium celebrations.
                   </p>
                   <p>
-                    With a capacity of up to 500 guests, our banquet hall is ideal for 
-                    weddings, receptions, corporate events, and grand celebrations. 
-                    Every detail, from the lighting to the acoustics, is designed to 
-                    create magic.
+                   With a capacity of 250–300 guests, the space is crafted to host intimate gatherings as well as grand occasions — all with seamless service and attention to detail.
+                  </p>
+                   <p>
+                   Every element — from lighting to layout — is curated to elevate your event experience.
+
                   </p>
                 </div>
 
@@ -73,12 +82,12 @@ const Banquet = () => {
                 <div className="flex gap-8 mb-8">
                   <div className="text-center">
                     <Users className="w-8 h-8 text-gold mx-auto mb-2" />
-                    <p className="font-display text-2xl text-secondary">500+</p>
+                    <p className="font-display text-2xl text-secondary">250-300+</p>
                     <p className="text-muted-foreground font-body text-sm">Guests</p>
                   </div>
                   <div className="text-center">
                     <Sparkles className="w-8 h-8 text-gold mx-auto mb-2" />
-                    <p className="font-display text-2xl text-secondary">10,000</p>
+                    <p className="font-display text-2xl text-secondary">5,000</p>
                     <p className="text-muted-foreground font-body text-sm">Sq Ft</p>
                   </div>
                 </div>

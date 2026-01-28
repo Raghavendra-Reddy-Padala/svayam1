@@ -9,21 +9,21 @@ const services = [
   {
     icon: Bed,
     title: "Luxurious Rooms",
-    description: "Elegantly appointed rooms and suites designed for comfort and sophistication. Experience royal comfort with modern amenities.",
+    description: "Thoughtfully designed rooms and suites where comfort is never compromised. From elegant interiors to modern amenities, every detail is curated for privacy, relaxation, and restful stays.",
     image: hotelRoomImage,
     link: "/rooms",
   },
   {
     icon: PartyPopper,
     title: "Grand Banquet Hall",
-    description: "Magnificent venue for weddings, celebrations, and corporate events. Create unforgettable memories in our royal setting.",
+    description: "A premium venue crafted for weddings, celebrations, and corporate gatherings. Spacious, elegant, and seamlessly managed — perfect for events that deserve grandeur.",
     image: banquetImage,
     link: "/banquet",
   },
   {
     icon: Utensils,
     title: "Fine Dining",
-    description: "Savor exquisite cuisines prepared by master chefs. From traditional delicacies to global flavors, indulge in culinary excellence.",
+    description: "Indulge in rich flavors and soulful cuisine prepared with care. Our restaurant blends tradition with contemporary tastes, offering a dining experience that feels both familiar and special",
     image: restaurantImage,
     link: "/dining",
   },
@@ -35,12 +35,12 @@ const ServicesSection = () => {
       <div className="container mx-auto px-6">
         {/* Section Header */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 0 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-center max-w-2xl mx-auto mb-16"
         >
-          <span className="text-[#FCECC7] font-body text-sm tracking-[0.3em] uppercase">
+          <span className="text-[#FFB404] font-body text-sm tracking-[0.3em] uppercase">
             Our Services
           </span>
           <h2 className="font-display text-4xl md:text-5xl text-secondary mt-4 mb-6">

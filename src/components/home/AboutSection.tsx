@@ -4,11 +4,12 @@ import { Award, Users, Calendar, MapPin } from "lucide-react";
 import hotelExterior from "@/assets/hotel-exterior.jpg";
 
 const stats = [
-  { icon: Calendar, value: "25+", label: "Years of Excellence" },
-  { icon: Users, value: "50K+", label: "Happy Guests" },
-  { icon: Award, value: "15+", label: "Awards Won" },
-  { icon: MapPin, value: "Prime", label: "Location" },
+  { icon: Calendar, value: "2026", label: "Established" },
+  { icon: Users, value: "5", label: "Visionaries" },
+  { icon: MapPin, value: "Karimnagar", label: "Prime Location" },
+  { icon: Award, value: "3★", label: "Premium Hotel" },
 ];
+
 
 const AboutSection = () => {
   return (
@@ -46,23 +47,19 @@ const AboutSection = () => {
               About Svayam
             </span>
             <h2 className="font-display text-4xl md:text-5xl text-cream mt-4 mb-6">
-              A Legacy of Royal Hospitality
+A Place Built on Togetherness
             </h2>
             <div className="w-20 h-px bg-gradient-to-r from-gold to-transparent mb-8" />
             
             <div className="space-y-4 text-cream/70 font-body leading-relaxed mb-8">
               <p>
-                Nestled in the heart of the city, Svayam stands as a testament to 
-                timeless elegance and unparalleled hospitality. For over two decades, 
-                we have been the preferred destination for discerning travelers, 
-                celebration seekers, and those who appreciate the finer things in life.
+              Svayam was born from a simple yet powerful idea — to create a space in Karimnagar where people can come together over great food, warm hospitality, and meaningful experiences.
               </p>
               <p>
-                Our philosophy is simple yet profound — "Truly Yours." Every service, 
-                every gesture, every detail is personalized to make you feel not just 
-                welcomed, but truly at home. From our meticulously designed rooms to 
-                our award-winning cuisine, every aspect of Svayam reflects our 
-                commitment to excellence.
+              Founded by five childhood friends, each bringing unique expertise and a shared love for hospitality, Svayam represents passion, purpose, and authenticity.
+              </p>
+              <p>
+               The name “Svayam”, inspired by spirituality and rooted in meaning, reflects our philosophy — this place is not ours, it is truly yours.
               </p>
             </div>
 

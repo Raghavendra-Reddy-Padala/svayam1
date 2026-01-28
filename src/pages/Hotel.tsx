@@ -27,7 +27,7 @@ const Hotel = () => {
         <PageHero
           title="Our Hotel"
           tagline="Welcome to Svayam"
-          subtitle="A sanctuary of luxury and comfort, where every detail is crafted to perfection"
+          subtitle="A modern three-star hotel designed to deliver comfort, warmth, and refined hospitality in the heart of Karimnagar."
           backgroundImage={hotelExterior}
         />
 
@@ -44,29 +44,28 @@ const Hotel = () => {
                   Our Story
                 </span>
                 <h2 className="font-display text-4xl md:text-5xl text-secondary mt-4 mb-6">
-                  Where Tradition Meets Luxury
-                </h2>
-                <div className="w-20 h-px bg-gradient-to-r from-gold to-transparent mb-6" />
-                
-                <div className="space-y-4 text-muted-foreground font-body leading-relaxed">
-                  <p>
-                    Svayam Hotel stands as a beacon of hospitality excellence in the heart 
-                    of the city. Established with a vision to offer guests an experience 
-                    that transcends ordinary accommodation, we have been serving discerning 
-                    travelers for over two decades.
-                  </p>
-                  <p>
-                    Our three-star property combines the grandeur of royal heritage with 
-                    modern amenities, creating a unique blend of comfort and sophistication. 
-                    From the moment you step through our doors, you're enveloped in an 
-                    atmosphere of warmth and elegance.
-                  </p>
-                  <p>
-                    Whether you're visiting for business, leisure, or a special celebration, 
-                    Svayam promises an experience that is "Truly Yours" — personalized, 
-                    memorable, and exceptional in every way.
-                  </p>
-                </div>
+  Where Vision Becomes Experience
+</h2>
+<div className="w-20 h-px bg-gradient-to-r from-gold to-transparent mb-6" />
+
+<div className="space-y-4 text-muted-foreground font-body leading-relaxed">
+  <p>
+    Svayam is a thoughtfully designed three-star hotel created to redefine 
+    modern hospitality in Karimnagar. Built with intention and care, it offers 
+    a space where comfort, warmth, and elegance come together effortlessly.
+  </p>
+  <p>
+    Every detail at Svayam — from our rooms and event spaces to our dining 
+    experience — is crafted around the guest. The focus is simple: seamless 
+    comfort, genuine service, and an environment that feels personal.
+  </p>
+  <p>
+    Whether you are here for a short stay, a celebration, or a meaningful 
+    gathering, Svayam ensures an experience that feels natural, welcoming, 
+    and truly yours.
+  </p>
+</div>
+
               </motion.div>
 
               <motion.div
@@ -146,8 +145,8 @@ const Hotel = () => {
                 Ready to Experience Svayam?
               </h2>
               <p className="text-muted-foreground font-body max-w-xl mx-auto mb-8">
-                Book your stay today and discover the royal hospitality that has 
-                made Svayam a preferred choice for thousands of guests.
+               Book your stay and discover hospitality designed around you.
+
               </p>
               <Button variant="gold" size="lg">
                 Book Your Stay

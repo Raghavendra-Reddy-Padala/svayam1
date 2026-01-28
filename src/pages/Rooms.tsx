@@ -3,48 +3,81 @@ import Footer from "@/components/layout/Footer";
 import PageHero from "@/components/shared/PageHero";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { Wifi, Tv, Wind, Coffee, Bath, Users, Maximize } from "lucide-react";
+import { Wifi, Tv, Wind, Coffee, Bath, Users, Maximize, ShieldCheck, Calendar } from "lucide-react";
 import hotelRoom from "@/assets/hotel-room.jpg";
 import gallery1 from "@/assets/gallery-1.jpg";
 import gallery4 from "@/assets/gallery-4.jpg";
 
 const roomTypes = [
   {
-    name: "Deluxe Room",
-    description: "Elegantly appointed room with modern amenities and city views. Perfect for business travelers and couples seeking comfort.",
-    size: "300 sq ft",
+    name: "Standard Room",
+    description:
+      "A smartly designed room ideal for short stays and business travelers. Minimal yet elegant interiors, soothing tones, and essential amenities ensure a comfortable and restful experience.",
+    size: "Approx. 200–220 sq ft",
     occupancy: "2 Adults",
     price: "₹4,500",
     image: hotelRoom,
-    amenities: ["King Bed", "City View", "Work Desk", "Mini Bar"],
+    amenities: [
+      "Queen / King Bed",
+      "Air Conditioning",
+      "Smart TV",
+      "Work Desk",
+      "High-Speed Wi-Fi",
+      "Tea & Coffee Setup",
+      "Premium Toiletries",
+    ],
   },
   {
-    name: "Premium Suite",
-    description: "Spacious suite with separate living area, premium furnishings, and enhanced amenities for an elevated stay experience.",
-    size: "500 sq ft",
-    occupancy: "2 Adults + 1 Child",
-    price: "₹7,500",
+    name: "Deluxe Room",
+    description:
+      "More space, refined interiors, and enhanced comfort. The Deluxe Room is perfect for guests who appreciate elegance with added functionality, making it suitable for longer stays.",
+    size: "Approx. 250–270 sq ft",
+    occupancy: "2 Adults",
+    price: "₹5,500",
     image: gallery1,
-    amenities: ["King Bed", "Living Area", "Bathtub", "Premium Bar"],
+    amenities: [
+      "Spacious Layout",
+      "King Bed",
+      "Air Conditioning",
+      "Smart TV",
+      "Dedicated Work Desk",
+      "City View (select rooms)",
+      "High-Speed Wi-Fi",
+    ],
   },
   {
-    name: "Royal Suite",
-    description: "Our finest accommodation featuring luxurious interiors, panoramic views, and exclusive services for the most discerning guests.",
-    size: "800 sq ft",
-    occupancy: "2 Adults + 2 Children",
-    price: "₹12,000",
+    name: "Suite Room",
+    description:
+      "A premium stay experience with approximately 300 sq. ft. of thoughtfully planned space. Designed for guests who value privacy, comfort, and a more indulgent stay without compromise.",
+    size: "300 sq ft",
+    occupancy: "2 Adults + 1 Child",
+    price: "₹6,500",
     image: gallery4,
-    amenities: ["King Bed", "Jacuzzi", "Private Balcony", "Butler Service"],
+    amenities: [
+      "300 sq ft Spacious Layout",
+      "King Bed",
+      "Separate Seating Area",
+      "Enhanced Privacy & Sound Comfort",
+      "Air Conditioning",
+      "Smart TV",
+      "Tea & Coffee Setup",
+      "Premium Toiletries",
+    ],
   },
 ];
 
+
 const standardAmenities = [
-  { icon: Wifi, label: "Free WiFi" },
+  { icon: Wifi, label: "High-Speed Wi-Fi" },
+  { icon: Wind, label: "Air Conditioning" },
   { icon: Tv, label: "Smart TV" },
-  { icon: Wind, label: "AC" },
-  { icon: Coffee, label: "Tea/Coffee" },
-  { icon: Bath, label: "Toiletries" },
+  { icon: Coffee, label: "Tea & Coffee Maker" },
+  { icon: Bath, label: "Premium Toiletries" },
+  { icon: Users, label: "24/7 Room Service" },
+  { icon: Calendar, label: "Daily Housekeeping" },
+  { icon: ShieldCheck, label: "Secure & Peaceful Environment" },
 ];
+
 
 const Rooms = () => {
   return (
@@ -54,7 +87,7 @@ const Rooms = () => {
         <PageHero
           title="Rooms & Suites"
           tagline="Accommodation"
-          subtitle="Discover our collection of thoughtfully designed rooms and suites"
+          subtitle="Comfort, privacy, and elegance — thoughtfully designed for modern living."
           backgroundImage={hotelRoom}
         />
 
@@ -75,8 +108,10 @@ const Rooms = () => {
               </h2>
               <div className="divider-gold mb-6" />
               <p className="text-muted-foreground font-body">
-                Each room is designed to provide comfort, elegance, and all the 
-                modern amenities you need for a perfect stay.
+               At Svayam, every room is crafted with one promise — your comfort comes first.
+ From calming interiors to functional layouts, our rooms offer a perfect balance of luxury, privacy, and convenience for business and leisure travelers alike.
+Whether you’re staying for a night or a few days, there’s a space that feels just right — Truly Yours.
+
               </p>
             </motion.div>
 

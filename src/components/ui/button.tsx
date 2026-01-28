@@ -23,6 +23,9 @@ const buttonVariants = cva(
         royal: "bg-secondary text-secondary-foreground hover:bg-navy-light border-0 uppercase tracking-widest",
         gold: "bg-gradient-to-r from-gold-dark via-gold to-gold-dark text-secondary hover:shadow-lg hover:shadow-gold/30 uppercase tracking-widest border-0",
         "royal-outline": "border-2 border-gold bg-transparent text-gold hover:bg-gold hover:text-secondary uppercase tracking-widest",
+
+    hero: "bg-gold text-secondary hover:bg-gold-light uppercase tracking-widest text-base px-8 py-6 shadow-lg hover:shadow-gold/40 transition-all duration-300",
+    "hero-outline": "border-2 border-white bg-transparent text-white hover:bg-white hover:text-secondary uppercase tracking-widest",
       },
       size: {
         default: "h-12 px-6 py-2",
